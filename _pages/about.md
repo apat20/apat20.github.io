@@ -17,7 +17,7 @@ During the summer of 2024, I had the opportunity to intern at [Nokia Bell Labs](
 
 Feel free to reach out to me if you are interested in my work, would like to collaborate, or if you need a reviewer for ICRA, IROS, TRO or RAL!
 
-[Download CV](https://drive.google.com/file/d/1Vx_tQmFsVf-FgLxcgUGc25w2264Btg3O/view?usp=sharing).
+[Download CV](https://drive.google.com/file/d/1NLBZvsKIgdtJTlP-M_hn_vnjanWRZmV7/view?usp=sharing).
 
 
 

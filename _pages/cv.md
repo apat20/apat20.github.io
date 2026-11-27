@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-[Download CV (PDF)](https://drive.google.com/file/d/1Vx_tQmFsVf-FgLxcgUGc25w2264Btg3O/view?usp=sharing).
+[Download CV (PDF)](https://drive.google.com/file/d/1NLBZvsKIgdtJTlP-M_hn_vnjanWRZmV7/view?usp=sharing).
 
 **Education**
 ======
